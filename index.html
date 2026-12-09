@@ -2,105 +2,166 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>잇다 — 우리 둘만의 캘린더 다이어리</title>
   <meta name="description" content="잇다는 커플이 함께 쓰는 캘린더 다이어리예요. 같은 하루를 각자의 마음으로 기록하고, 다가올 데이트와 기념일을 함께 챙겨요.">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="잇다 — 우리 둘만의 캘린더 다이어리">
   <meta property="og:description" content="같은 하루, 서로의 마음을 기록하는 커플 캘린더 다이어리">
-  <meta property="og:image" content="assets/img/icon-512.png">
+  <meta property="og:image" content="https://kimgtae12.github.io/itda/assets/img/icon-512.png">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/landing.css">
 </head>
-<body>
-  <header class="site-header">
+<body class="landing">
+  <header class="l-header">
     <div class="wrap">
       <a class="brand" href="./"><img src="assets/img/icon-512.png" alt="">잇다</a>
-      <nav class="site-nav">
-        <a href="#features">기능</a>
-        <a href="#contact">문의</a>
-      </nav>
+      <a class="cta-mini" href="#contact">문의하기</a>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <!-- 1. HERO -->
+    <section class="hero2">
       <div class="wrap">
-        <div>
-          <img class="hero-icon" src="assets/img/icon-512.png" alt="잇다 앱 아이콘">
-          <p class="eyebrow">Couple Calendar Diary</p>
-          <h1>잇다</h1>
-          <p class="lead">우리 둘만의 캘린더 다이어리.<br>같은 하루를, 서로의 마음으로 기록해요.</p>
-          <div class="store-badges">
-            <span class="badge is-soon">App Store · 곧 출시</span>
-            <span class="badge is-soon">Google Play · 곧 출시</span>
+        <svg class="pencil" viewBox="20 34 60 32" aria-hidden="true">
+          <path pathLength="1" d="M50.00 50.00 L50.63 50.58 L51.26 51.15 L51.88 51.72 L52.51 52.29 L53.13 52.85 L53.75 53.40 L54.37 53.94 L54.99 54.47 L55.60 54.99 L56.21 55.50 L56.82 55.99 L57.42 56.47 L58.01 56.92 L58.60 57.36 L59.18 57.78 L59.76 58.17 L60.33 58.55 L60.90 58.90 L61.45 59.23 L62.00 59.53 L62.54 59.80 L63.07 60.05 L63.59 60.27 L64.11 60.46 L64.61 60.63 L65.10 60.76 L65.59 60.86 L66.06 60.94 L66.52 60.98 L66.97 61.00 L67.41 60.98 L67.84 60.94 L68.25 60.86 L68.65 60.76 L69.04 60.63 L69.42 60.46 L69.78 60.27 L70.13 60.05 L70.46 59.80 L70.78 59.53 L71.09 59.23 L71.38 58.90 L71.66 58.55 L71.93 58.17 L72.17 57.78 L72.41 57.36 L72.62 56.92 L72.83 56.47 L73.01 55.99 L73.18 55.50 L73.34 54.99 L73.48 54.47 L73.60 53.94 L73.70 53.40 L73.79 52.85 L73.87 52.29 L73.93 51.72 L73.97 51.15 L73.99 50.58 L74.00 50.00 L73.99 49.42 L73.97 48.85 L73.93 48.28 L73.87 47.71 L73.79 47.15 L73.70 46.60 L73.60 46.06 L73.48 45.53 L73.34 45.01 L73.18 44.50 L73.01 44.01 L72.83 43.53 L72.62 43.08 L72.41 42.64 L72.17 42.22 L71.93 41.83 L71.66 41.45 L71.38 41.10 L71.09 40.77 L70.78 40.47 L70.46 40.20 L70.13 39.95 L69.78 39.73 L69.42 39.54 L69.04 39.37 L68.65 39.24 L68.25 39.14 L67.84 39.06 L67.41 39.02 L66.97 39.00 L66.52 39.02 L66.06 39.06 L65.59 39.14 L65.10 39.24 L64.61 39.37 L64.11 39.54 L63.59 39.73 L63.07 39.95 L62.54 40.20 L62.00 40.47 L61.45 40.77 L60.90 41.10 L60.33 41.45 L59.76 41.83 L59.18 42.22 L58.60 42.64 L58.01 43.08 L57.42 43.53 L56.82 44.01 L56.21 44.50 L55.60 45.01 L54.99 45.53 L54.37 46.06 L53.75 46.60 L53.13 47.15 L52.51 47.71 L51.88 48.28 L51.26 48.85 L50.63 49.42 L50.00 50.00 L49.37 50.58 L48.74 51.15 L48.12 51.72 L47.49 52.29 L46.87 52.85 L46.25 53.40 L45.63 53.94 L45.01 54.47 L44.40 54.99 L43.79 55.50 L43.18 55.99 L42.58 56.47 L41.99 56.92 L41.40 57.36 L40.82 57.78 L40.24 58.17 L39.67 58.55 L39.10 58.90 L38.55 59.23 L38.00 59.53 L37.46 59.80 L36.93 60.05 L36.41 60.27 L35.89 60.46 L35.39 60.63 L34.90 60.76 L34.41 60.86 L33.94 60.94 L33.48 60.98 L33.03 61.00 L32.59 60.98 L32.16 60.94 L31.75 60.86 L31.35 60.76 L30.96 60.63 L30.58 60.46 L30.22 60.27 L29.87 60.05 L29.54 59.80 L29.22 59.53 L28.91 59.23 L28.62 58.90 L28.34 58.55 L28.07 58.17 L27.83 57.78 L27.59 57.36 L27.38 56.92 L27.17 56.47 L26.99 55.99 L26.82 55.50 L26.66 54.99 L26.52 54.47 L26.40 53.94 L26.30 53.40 L26.21 52.85 L26.13 52.29 L26.07 51.72 L26.03 51.15 L26.01 50.58 L26.00 50.00 L26.01 49.42 L26.03 48.85 L26.07 48.28 L26.13 47.71 L26.21 47.15 L26.30 46.60 L26.40 46.06 L26.52 45.53 L26.66 45.01 L26.82 44.50 L26.99 44.01 L27.17 43.53 L27.38 43.08 L27.59 42.64 L27.83 42.22 L28.07 41.83 L28.34 41.45 L28.62 41.10 L28.91 40.77 L29.22 40.47 L29.54 40.20 L29.87 39.95 L30.22 39.73 L30.58 39.54 L30.96 39.37 L31.35 39.24 L31.75 39.14 L32.16 39.06 L32.59 39.02 L33.03 39.00 L33.48 39.02 L33.94 39.06 L34.41 39.14 L34.90 39.24 L35.39 39.37 L35.89 39.54 L36.41 39.73 L36.93 39.95 L37.46 40.20 L38.00 40.47 L38.55 40.77 L39.10 41.10 L39.67 41.45 L40.24 41.83 L40.82 42.22 L41.40 42.64 L41.99 43.08 L42.58 43.53 L43.18 44.01 L43.79 44.50 L44.40 45.01 L45.01 45.53 L45.63 46.06 L46.25 46.60 L46.87 47.15 L47.49 47.71 L48.12 48.28 L48.74 48.85 L49.37 49.42 L50.00 50.00 Z"/>
+          <path class="ghost" pathLength="1" transform="translate(0.5 0.4)" d="M50.00 50.00 L50.63 50.58 L51.26 51.15 L51.88 51.72 L52.51 52.29 L53.13 52.85 L53.75 53.40 L54.37 53.94 L54.99 54.47 L55.60 54.99 L56.21 55.50 L56.82 55.99 L57.42 56.47 L58.01 56.92 L58.60 57.36 L59.18 57.78 L59.76 58.17 L60.33 58.55 L60.90 58.90 L61.45 59.23 L62.00 59.53 L62.54 59.80 L63.07 60.05 L63.59 60.27 L64.11 60.46 L64.61 60.63 L65.10 60.76 L65.59 60.86 L66.06 60.94 L66.52 60.98 L66.97 61.00 L67.41 60.98 L67.84 60.94 L68.25 60.86 L68.65 60.76 L69.04 60.63 L69.42 60.46 L69.78 60.27 L70.13 60.05 L70.46 59.80 L70.78 59.53 L71.09 59.23 L71.38 58.90 L71.66 58.55 L71.93 58.17 L72.17 57.78 L72.41 57.36 L72.62 56.92 L72.83 56.47 L73.01 55.99 L73.18 55.50 L73.34 54.99 L73.48 54.47 L73.60 53.94 L73.70 53.40 L73.79 52.85 L73.87 52.29 L73.93 51.72 L73.97 51.15 L73.99 50.58 L74.00 50.00 L73.99 49.42 L73.97 48.85 L73.93 48.28 L73.87 47.71 L73.79 47.15 L73.70 46.60 L73.60 46.06 L73.48 45.53 L73.34 45.01 L73.18 44.50 L73.01 44.01 L72.83 43.53 L72.62 43.08 L72.41 42.64 L72.17 42.22 L71.93 41.83 L71.66 41.45 L71.38 41.10 L71.09 40.77 L70.78 40.47 L70.46 40.20 L70.13 39.95 L69.78 39.73 L69.42 39.54 L69.04 39.37 L68.65 39.24 L68.25 39.14 L67.84 39.06 L67.41 39.02 L66.97 39.00 L66.52 39.02 L66.06 39.06 L65.59 39.14 L65.10 39.24 L64.61 39.37 L64.11 39.54 L63.59 39.73 L63.07 39.95 L62.54 40.20 L62.00 40.47 L61.45 40.77 L60.90 41.10 L60.33 41.45 L59.76 41.83 L59.18 42.22 L58.60 42.64 L58.01 43.08 L57.42 43.53 L56.82 44.01 L56.21 44.50 L55.60 45.01 L54.99 45.53 L54.37 46.06 L53.75 46.60 L53.13 47.15 L52.51 47.71 L51.88 48.28 L51.26 48.85 L50.63 49.42 L50.00 50.00 L49.37 50.58 L48.74 51.15 L48.12 51.72 L47.49 52.29 L46.87 52.85 L46.25 53.40 L45.63 53.94 L45.01 54.47 L44.40 54.99 L43.79 55.50 L43.18 55.99 L42.58 56.47 L41.99 56.92 L41.40 57.36 L40.82 57.78 L40.24 58.17 L39.67 58.55 L39.10 58.90 L38.55 59.23 L38.00 59.53 L37.46 59.80 L36.93 60.05 L36.41 60.27 L35.89 60.46 L35.39 60.63 L34.90 60.76 L34.41 60.86 L33.94 60.94 L33.48 60.98 L33.03 61.00 L32.59 60.98 L32.16 60.94 L31.75 60.86 L31.35 60.76 L30.96 60.63 L30.58 60.46 L30.22 60.27 L29.87 60.05 L29.54 59.80 L29.22 59.53 L28.91 59.23 L28.62 58.90 L28.34 58.55 L28.07 58.17 L27.83 57.78 L27.59 57.36 L27.38 56.92 L27.17 56.47 L26.99 55.99 L26.82 55.50 L26.66 54.99 L26.52 54.47 L26.40 53.94 L26.30 53.40 L26.21 52.85 L26.13 52.29 L26.07 51.72 L26.03 51.15 L26.01 50.58 L26.00 50.00 L26.01 49.42 L26.03 48.85 L26.07 48.28 L26.13 47.71 L26.21 47.15 L26.30 46.60 L26.40 46.06 L26.52 45.53 L26.66 45.01 L26.82 44.50 L26.99 44.01 L27.17 43.53 L27.38 43.08 L27.59 42.64 L27.83 42.22 L28.07 41.83 L28.34 41.45 L28.62 41.10 L28.91 40.77 L29.22 40.47 L29.54 40.20 L29.87 39.95 L30.22 39.73 L30.58 39.54 L30.96 39.37 L31.35 39.24 L31.75 39.14 L32.16 39.06 L32.59 39.02 L33.03 39.00 L33.48 39.02 L33.94 39.06 L34.41 39.14 L34.90 39.24 L35.39 39.37 L35.89 39.54 L36.41 39.73 L36.93 39.95 L37.46 40.20 L38.00 40.47 L38.55 40.77 L39.10 41.10 L39.67 41.45 L40.24 41.83 L40.82 42.22 L41.40 42.64 L41.99 43.08 L42.58 43.53 L43.18 44.01 L43.79 44.50 L44.40 45.01 L45.01 45.53 L45.63 46.06 L46.25 46.60 L46.87 47.15 L47.49 47.71 L48.12 48.28 L48.74 48.85 L49.37 49.42 L50.00 50.00 Z"/>
+        </svg>
+        <h1>잇다</h1>
+        <p class="sub">우리 둘만의 캘린더 다이어리<br>같은 하루를, 서로의 마음으로</p>
+        <div class="badges">
+          <span class="pill">App Store · 곧 출시</span>
+          <span class="pill">Google Play · 곧 출시</span>
+        </div>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="ph p-left" data-speed="0.18"><img src="assets/img/screens/timeline.webp" alt=""></div>
+        <div class="ph p-main" data-speed="-0.08"><img src="assets/img/screens/calendar.webp" alt=""></div>
+        <div class="ph p-right" data-speed="0.28"><img src="assets/img/screens/diary.webp" alt=""></div>
+      </div>
+      <span class="scroll-hint">SCROLL</span>
+    </section>
+
+    <!-- 2. STATEMENT -->
+    <section class="statement">
+      <div class="wrap">
+        <p>
+          <span class="line">사진 한 장,</span>
+          <span class="line">한 줄의 감상.</span>
+          <span class="line">흩어지던 우리의 하루를</span>
+          <span class="line">하나의 이야기로 잇다.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. FEATURES -->
+    <section class="showcase" id="features">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Features</p>
+          <h2>둘이 함께 쓰는<br>단 하나의 다이어리</h2>
+        </div>
+
+        <div class="grid">
+          <div class="sticky-phone" aria-hidden="true">
+            <img class="is-active" data-screen="calendar" src="assets/img/screens/calendar.webp" alt="">
+            <img data-screen="diary" src="assets/img/screens/diary.webp" alt="">
+            <img data-screen="timeline" src="assets/img/screens/timeline.webp" alt="">
+            <img data-screen="schedule" src="assets/img/screens/schedule.webp" alt="">
+            <img data-screen="bucket" src="assets/img/screens/bucket.webp" alt="">
+          </div>
+
+          <div class="f-list">
+            <article class="f-card reveal" data-screen="calendar">
+              <span class="num">01</span>
+              <h3>사진으로 채워지는<br>우리의 캘린더</h3>
+              <p>데이트한 날마다 사진이 캘린더에 쌓여요. 한 달을 넘겨보기만 해도 함께 보낸 시간이 한눈에 보여요.</p>
+              <div class="shot"><img data-speed="-0.06" src="assets/img/screens/calendar.webp" alt="사진 썸네일로 채워진 캘린더 화면" loading="lazy"></div>
+            </article>
+            <article class="f-card reveal" data-screen="diary">
+              <span class="num">02</span>
+              <h3>같은 하루,<br>서로의 마음을 기록해요</h3>
+              <p>하나의 일기에 각자의 감상과 별점을 따로 남겨요. 내가 쓴 기록은 나만 고칠 수 있어요.</p>
+              <div class="shot"><img data-speed="-0.06" src="assets/img/screens/diary.webp" alt="두 사람의 감상이 담긴 일기 화면" loading="lazy"></div>
+            </article>
+            <article class="f-card reveal" data-screen="timeline">
+              <span class="num">03</span>
+              <h3>쌓여가는<br>우리의 이야기</h3>
+              <p>영화, 식사, 산책, 여행, 운동까지. 날짜별로 모아보는 둘만의 타임라인.</p>
+              <div class="shot"><img data-speed="-0.06" src="assets/img/screens/timeline.webp" alt="타임라인 화면" loading="lazy"></div>
+            </article>
+            <article class="f-card reveal" data-screen="schedule">
+              <span class="num">04</span>
+              <h3>다가올 데이트도<br>함께 준비해요</h3>
+              <p>일정과 준비물 체크리스트를 둘이 함께 채우고, 새 일정이 생기면 알림으로 알려드려요.</p>
+              <div class="shot"><img data-speed="-0.06" src="assets/img/screens/schedule.webp" alt="일정과 체크리스트 화면" loading="lazy"></div>
+            </article>
+            <article class="f-card reveal" data-screen="bucket">
+              <span class="num">05</span>
+              <h3>함께 하고 싶은 것들,<br>하나씩</h3>
+              <p>카테고리별 커플 버킷리스트를 만들고, 이룬 것은 하나씩 체크해요.</p>
+              <div class="shot"><img data-speed="-0.06" src="assets/img/screens/bucket.webp" alt="버킷리스트 화면" loading="lazy"></div>
+            </article>
           </div>
         </div>
-        <img class="hero-shot" src="assets/img/screens/calendar.webp" alt="사진 썸네일로 채워진 잇다 캘린더 화면">
       </div>
     </section>
 
-    <section class="features" id="features">
-      <div class="wrap">
-        <p class="section-title">Features</p>
-
-        <article class="feature">
-          <div>
-            <h2>사진 한 장으로 채워지는<br>우리의 캘린더</h2>
-            <p>데이트한 날마다 사진이 캘린더에 쌓여요. 한 달을 넘겨보기만 해도 우리가 보낸 시간이 한눈에 보여요.</p>
-          </div>
-          <img src="assets/img/screens/calendar.webp" alt="캘린더 화면" loading="lazy">
-        </article>
-
-        <article class="feature">
-          <div>
-            <h2>같은 하루,<br>서로의 마음을 기록해요</h2>
-            <p>하나의 일기에 각자의 감상과 별점을 따로 남겨요. 내가 쓴 기록은 나만 고칠 수 있어요.</p>
-          </div>
-          <img src="assets/img/screens/diary.webp" alt="두 사람의 감상이 담긴 일기 상세 화면" loading="lazy">
-        </article>
-
-        <article class="feature">
-          <div>
-            <h2>쌓여가는<br>우리의 이야기</h2>
-            <p>영화, 식사, 산책, 여행, 운동까지. 날짜별로 모아보는 둘만의 타임라인.</p>
-          </div>
-          <img src="assets/img/screens/timeline.webp" alt="타임라인 화면" loading="lazy">
-        </article>
-
-        <article class="feature">
-          <div>
-            <h2>다가올 데이트도<br>함께 준비해요</h2>
-            <p>일정과 준비물 체크리스트를 둘이 함께 채우고, 새 일정이 생기면 알림으로 알려드려요.</p>
-          </div>
-          <img src="assets/img/screens/schedule.webp" alt="일정과 체크리스트 화면" loading="lazy">
-        </article>
-
-        <article class="feature">
-          <div>
-            <h2>함께 하고 싶은 것들,<br>하나씩</h2>
-            <p>카테고리별 커플 버킷리스트를 만들고, 이룬 것은 하나씩 체크해요.</p>
-          </div>
-          <img src="assets/img/screens/bucket.webp" alt="버킷리스트 화면" loading="lazy">
-        </article>
-
-        <article class="feature">
-          <div>
-            <h2>소중한 날을<br>잊지 않도록</h2>
-            <p>처음 만난 날부터 100일, 1년, 1,000일까지. 기념일을 자동으로 계산해서 챙겨드려요.</p>
-          </div>
-          <img src="assets/img/screens/anniversary.webp" alt="기념일 화면" loading="lazy">
-        </article>
+    <!-- 4. MARQUEE -->
+    <section class="marquee" aria-label="기록할 수 있는 데이트 종류">
+      <div class="row">
+        <span class="chip">🎬 영화</span><span class="chip fill">🍝 식사</span><span class="chip">☕ 카페</span><span class="chip fill">🌿 산책</span><span class="chip">✈️ 여행</span><span class="chip fill">🏃 운동</span>
+        <span class="chip">🎬 영화</span><span class="chip fill">🍝 식사</span><span class="chip">☕ 카페</span><span class="chip fill">🌿 산책</span><span class="chip">✈️ 여행</span><span class="chip fill">🏃 운동</span>
+      </div>
+      <div class="row rev">
+        <span class="chip fill">📅 일정</span><span class="chip">✅ 체크리스트</span><span class="chip fill">🪣 버킷리스트</span><span class="chip">🔔 알림</span><span class="chip fill">💌 한마디</span><span class="chip">⭐ 별점</span>
+        <span class="chip fill">📅 일정</span><span class="chip">✅ 체크리스트</span><span class="chip fill">🪣 버킷리스트</span><span class="chip">🔔 알림</span><span class="chip fill">💌 한마디</span><span class="chip">⭐ 별점</span>
       </div>
     </section>
 
-    <section class="contact" id="contact">
+    <!-- 5. ANNIVERSARY -->
+    <section class="anniv">
+      <svg class="bg-line" viewBox="20 34 60 32" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-speed="0.15">
+        <path d="M50.00 50.00 L50.63 50.58 L51.26 51.15 L51.88 51.72 L52.51 52.29 L53.13 52.85 L53.75 53.40 L54.37 53.94 L54.99 54.47 L55.60 54.99 L56.21 55.50 L56.82 55.99 L57.42 56.47 L58.01 56.92 L58.60 57.36 L59.18 57.78 L59.76 58.17 L60.33 58.55 L60.90 58.90 L61.45 59.23 L62.00 59.53 L62.54 59.80 L63.07 60.05 L63.59 60.27 L64.11 60.46 L64.61 60.63 L65.10 60.76 L65.59 60.86 L66.06 60.94 L66.52 60.98 L66.97 61.00 L67.41 60.98 L67.84 60.94 L68.25 60.86 L68.65 60.76 L69.04 60.63 L69.42 60.46 L69.78 60.27 L70.13 60.05 L70.46 59.80 L70.78 59.53 L71.09 59.23 L71.38 58.90 L71.66 58.55 L71.93 58.17 L72.17 57.78 L72.41 57.36 L72.62 56.92 L72.83 56.47 L73.01 55.99 L73.18 55.50 L73.34 54.99 L73.48 54.47 L73.60 53.94 L73.70 53.40 L73.79 52.85 L73.87 52.29 L73.93 51.72 L73.97 51.15 L73.99 50.58 L74.00 50.00 L73.99 49.42 L73.97 48.85 L73.93 48.28 L73.87 47.71 L73.79 47.15 L73.70 46.60 L73.60 46.06 L73.48 45.53 L73.34 45.01 L73.18 44.50 L73.01 44.01 L72.83 43.53 L72.62 43.08 L72.41 42.64 L72.17 42.22 L71.93 41.83 L71.66 41.45 L71.38 41.10 L71.09 40.77 L70.78 40.47 L70.46 40.20 L70.13 39.95 L69.78 39.73 L69.42 39.54 L69.04 39.37 L68.65 39.24 L68.25 39.14 L67.84 39.06 L67.41 39.02 L66.97 39.00 L66.52 39.02 L66.06 39.06 L65.59 39.14 L65.10 39.24 L64.61 39.37 L64.11 39.54 L63.59 39.73 L63.07 39.95 L62.54 40.20 L62.00 40.47 L61.45 40.77 L60.90 41.10 L60.33 41.45 L59.76 41.83 L59.18 42.22 L58.60 42.64 L58.01 43.08 L57.42 43.53 L56.82 44.01 L56.21 44.50 L55.60 45.01 L54.99 45.53 L54.37 46.06 L53.75 46.60 L53.13 47.15 L52.51 47.71 L51.88 48.28 L51.26 48.85 L50.63 49.42 L50.00 50.00 L49.37 50.58 L48.74 51.15 L48.12 51.72 L47.49 52.29 L46.87 52.85 L46.25 53.40 L45.63 53.94 L45.01 54.47 L44.40 54.99 L43.79 55.50 L43.18 55.99 L42.58 56.47 L41.99 56.92 L41.40 57.36 L40.82 57.78 L40.24 58.17 L39.67 58.55 L39.10 58.90 L38.55 59.23 L38.00 59.53 L37.46 59.80 L36.93 60.05 L36.41 60.27 L35.89 60.46 L35.39 60.63 L34.90 60.76 L34.41 60.86 L33.94 60.94 L33.48 60.98 L33.03 61.00 L32.59 60.98 L32.16 60.94 L31.75 60.86 L31.35 60.76 L30.96 60.63 L30.58 60.46 L30.22 60.27 L29.87 60.05 L29.54 59.80 L29.22 59.53 L28.91 59.23 L28.62 58.90 L28.34 58.55 L28.07 58.17 L27.83 57.78 L27.59 57.36 L27.38 56.92 L27.17 56.47 L26.99 55.99 L26.82 55.50 L26.66 54.99 L26.52 54.47 L26.40 53.94 L26.30 53.40 L26.21 52.85 L26.13 52.29 L26.07 51.72 L26.03 51.15 L26.01 50.58 L26.00 50.00 L26.01 49.42 L26.03 48.85 L26.07 48.28 L26.13 47.71 L26.21 47.15 L26.30 46.60 L26.40 46.06 L26.52 45.53 L26.66 45.01 L26.82 44.50 L26.99 44.01 L27.17 43.53 L27.38 43.08 L27.59 42.64 L27.83 42.22 L28.07 41.83 L28.34 41.45 L28.62 41.10 L28.91 40.77 L29.22 40.47 L29.54 40.20 L29.87 39.95 L30.22 39.73 L30.58 39.54 L30.96 39.37 L31.35 39.24 L31.75 39.14 L32.16 39.06 L32.59 39.02 L33.03 39.00 L33.48 39.02 L33.94 39.06 L34.41 39.14 L34.90 39.24 L35.39 39.37 L35.89 39.54 L36.41 39.73 L36.93 39.95 L37.46 40.20 L38.00 40.47 L38.55 40.77 L39.10 41.10 L39.67 41.45 L40.24 41.83 L40.82 42.22 L41.40 42.64 L41.99 43.08 L42.58 43.53 L43.18 44.01 L43.79 44.50 L44.40 45.01 L45.01 45.53 L45.63 46.06 L46.25 46.60 L46.87 47.15 L47.49 47.71 L48.12 48.28 L48.74 48.85 L49.37 49.42 L50.00 50.00 Z"/>
+      </svg>
+      <div class="wrap reveal">
+        <p class="kicker">Anniversary</p>
+        <div class="count" data-count="1000">0<small>일</small></div>
+        <p>처음 만난 날부터 100일, 1년, 그리고 1,000일까지.<br>소중한 날은 잇다가 기억하고 알려드려요.</p>
+        <div class="milestones"><span>처음 만난 날</span><span>100일</span><span>200일</span><span>1주년</span><span>500일</span><span>1,000일</span></div>
+      </div>
+    </section>
+
+    <!-- 6. PROMISE -->
+    <section class="promise">
       <div class="wrap">
-        <h2>문의하기</h2>
-        <p>이용 중 불편한 점이나 제안이 있다면 언제든 메일로 알려주세요.</p>
-        <a class="mail" href="mailto:kimgtea@naver.com">kimgtea@naver.com</a>
+        <div class="reveal">
+          <p class="kicker">Privacy</p>
+          <h2>둘만의 기록은<br>둘만 볼 수 있도록</h2>
+        </div>
+        <ul>
+          <li class="reveal"><strong>연결된 파트너에게만</strong>기록은 커플로 연결된 두 사람에게만 보여요.</li>
+          <li class="reveal"><strong>내 감상은 나만 수정</strong>같은 일기라도 각자의 감상은 작성자만 고칠 수 있어요.</li>
+          <li class="reveal"><strong>광고·추적 없음</strong>앱과 웹사이트 모두 광고 추적 도구를 쓰지 않아요.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. FINAL CTA -->
+    <section class="final" id="contact">
+      <div class="wrap reveal">
+        <h2>오늘의 하루를<br>내일로 잇다</h2>
+        <p>곧 App Store와 Google Play에서 만나요.</p>
+        <div class="badges">
+          <span class="pill">App Store · 곧 출시</span>
+          <span class="pill">Google Play · 곧 출시</span>
+        </div>
+        <a class="mail" href="mailto:kimgtea@naver.com">문의 · kimgtea@naver.com</a>
       </div>
     </section>
   </main>
@@ -111,5 +172,7 @@
       <span><a href="privacy/"><strong>개인정보처리방침</strong></a></span>
     </div>
   </footer>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
