@@ -1,4 +1,4 @@
-/* ===== 덧선 랜딩 — mobile first ===== */
+/* ===== 듀엣로그 랜딩 — mobile first ===== */
 :root {
   --ink: #111111;
   --ink-2: #474747;
@@ -35,7 +35,7 @@ body.landing { background: var(--paper); overflow-x: clip; }
   position: relative; min-height: 100svh; padding: 96px 0 0;
   display: flex; flex-direction: column; align-items: center; text-align: center; overflow: hidden;
 }
-.hero2 .pencil { width: min(220px, 52vw); height: auto; margin-bottom: 8px; }
+.hero2 .pencil { width: min(240px, 58vw); height: auto; margin-bottom: 16px; }
 .hero2 .pencil path {
   fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round;
   stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 2.4s .2s var(--ease) forwards;
@@ -45,7 +45,8 @@ body.landing { background: var(--paper); overflow-x: clip; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 
 .hero2 h1 {
-  font-size: clamp(84px, 26vw, 200px); font-weight: 800; letter-spacing: -0.06em; line-height: .95;
+  /* 4글자 이름: 화면을 꽉 채우기보다 연필선 로고가 주인공이 되도록 한 단계 낮춘 크기 */
+  font-size: clamp(48px, 14vw, 96px); font-weight: 800; letter-spacing: -0.045em; line-height: 1;
 }
 .hero2 .sub { margin-top: 24px; font-size: clamp(17px, 4.4vw, 22px); color: var(--ink-2); line-height: 1.55; }
 .hero2 .badges { margin-top: 36px; display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
