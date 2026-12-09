@@ -31,13 +31,13 @@
     ticking = true;
     requestAnimationFrame(() => {
       onHeader();
+      syncPhone();
       if (!reduce) { applyParallax(); lightLines(); }
       ticking = false;
     });
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
-  onScroll();
 
   /* ---------- 등장 애니메이션 ---------- */
   const revealIO = new IntersectionObserver((entries) => {
@@ -45,18 +45,25 @@
   }, { rootMargin: '0px 0px -10% 0px' });
   document.querySelectorAll('.reveal').forEach((el) => revealIO.observe(el));
 
-  /* ---------- 데스크톱 sticky 폰: 보고 있는 기능에 맞춰 화면 교체 ---------- */
+  /* ---------- 데스크톱 sticky 폰: 화면 중앙에 가장 가까운 기능 카드의 화면을 보여줌 ---------- */
   const shots = [...document.querySelectorAll('.sticky-phone img')];
-  if (shots.length) {
-    const featIO = new IntersectionObserver((entries) => {
-      for (const e of entries) {
-        if (!e.isIntersecting) continue;
-        const key = e.target.dataset.screen;
-        shots.forEach((img) => img.classList.toggle('is-active', img.dataset.screen === key));
-      }
-    }, { rootMargin: '-45% 0px -45% 0px' });
-    document.querySelectorAll('.f-card[data-screen]').forEach((el) => featIO.observe(el));
-  }
+  const cards = [...document.querySelectorAll('.f-card[data-screen]')];
+  let activeKey = 'calendar';
+  const syncPhone = () => {
+    if (!shots.length || !cards.length) return;
+    const mid = window.innerHeight / 2;
+    let best = null, bestDist = Infinity;
+    for (const c of cards) {
+      const r = c.getBoundingClientRect();
+      const d = Math.abs(r.top + r.height / 2 - mid);
+      if (d < bestDist) { bestDist = d; best = c; }
+    }
+    const key = best && best.dataset.screen;
+    if (key && key !== activeKey) {
+      activeKey = key;
+      shots.forEach((img) => img.classList.toggle('is-active', img.dataset.screen === key));
+    }
+  };
 
   /* ---------- 1,000일 카운트업 ---------- */
   const counter = document.querySelector('[data-count]');
@@ -80,4 +87,7 @@
       io.observe(counter);
     }
   }
+
+  // 모든 함수가 정의된 뒤 첫 상태 반영 (새로고침으로 중간 위치에서 열렸을 때 포함)
+  onScroll();
 })();
