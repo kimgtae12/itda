@@ -54,6 +54,10 @@ body.landing { background: var(--paper); overflow-x: clip; }
   display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 18px;
   border-radius: 999px; font-size: 14px; font-weight: 600; border: 1px solid var(--line); color: var(--ink-3); background: #fff;
 }
+/* 출시된 스토어: 누를 수 있는 검은 버튼 (출시 전 스토어는 회색 pill 그대로) */
+.pill--store { background: var(--ink); color: #fff; border-color: var(--ink); text-decoration: none; transition: transform .2s var(--ease), opacity .2s; }
+.pill--store:hover { opacity: .88; }
+.pill--store:active { transform: scale(.97); }
 .hero2 .stage { position: relative; width: 100%; height: clamp(360px, 92vw, 620px); margin-top: 56px; }
 /* 위치는 .ph 래퍼가, 패럴랙스 transform은 JS가 담당 (서로 충돌하지 않도록 분리) */
 .hero2 .stage .ph { position: absolute; left: 50%; will-change: transform; }
