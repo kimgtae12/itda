@@ -169,6 +169,8 @@ body.landing { background: var(--paper); overflow-x: clip; }
   .marquee { padding: 120px 0; }
 }
 
+.promise.faq ul { grid-template-columns: 1fr; max-width: 720px; }
+
 /* ===== reduced motion ===== */
 @media (prefers-reduced-motion: reduce) {
   .hero2 .pencil path { animation: none; stroke-dashoffset: 0; }
