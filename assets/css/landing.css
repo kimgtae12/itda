@@ -49,15 +49,16 @@ body.landing { background: var(--paper); overflow-x: clip; }
   font-size: clamp(48px, 14vw, 96px); font-weight: 800; letter-spacing: -0.045em; line-height: 1;
 }
 .hero2 .sub { margin-top: 24px; font-size: clamp(17px, 4.4vw, 22px); color: var(--ink-2); line-height: 1.55; }
-.hero2 .badges { margin-top: 36px; display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.hero2 .badges { margin-top: 36px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; justify-content: center; }
 .pill {
   display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 18px;
   border-radius: 999px; font-size: 14px; font-weight: 600; border: 1px solid var(--line); color: var(--ink-3); background: #fff;
 }
-/* 출시된 스토어: 누를 수 있는 검은 버튼 (출시 전 스토어는 회색 pill 그대로) */
-.pill--store { background: var(--ink); color: #fff; border-color: var(--ink); text-decoration: none; transition: transform .2s var(--ease), opacity .2s; }
-.pill--store:hover { opacity: .88; }
-.pill--store:active { transform: scale(.97); }
+/* 공식 스토어 배지. Google 배지 PNG는 사방에 투명 여백이 있어 음수 마진으로 상쇄해 높이를 맞춘다 */
+.store-badge { display: inline-flex; align-items: center; height: 48px; transition: opacity .2s; }
+.store-badge:hover { opacity: .85; }
+.store-badge--apple img { height: 48px; width: auto; }
+.store-badge--google img { height: 63px; width: auto; max-width: none; }
 .hero2 .stage { position: relative; width: 100%; height: clamp(360px, 92vw, 620px); margin-top: 56px; }
 /* 위치는 .ph 래퍼가, 패럴랙스 transform은 JS가 담당 (서로 충돌하지 않도록 분리) */
 .hero2 .stage .ph { position: absolute; left: 50%; will-change: transform; }
@@ -135,7 +136,7 @@ body.landing { background: var(--paper); overflow-x: clip; }
 .final { padding: 100px 0 120px; text-align: center; }
 .final h2 { font-size: clamp(34px, 9vw, 64px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.15; }
 .final p { margin-top: 24px; color: var(--ink-2); }
-.final .badges { margin-top: 36px; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.final .badges { margin-top: 36px; display: flex; gap: 12px; align-items: center; justify-content: center; flex-wrap: wrap; }
 .final .mail { display: inline-block; margin-top: 48px; font-weight: 700; font-size: 17px; }
 
 /* ===== desktop ===== */
