@@ -2,6 +2,10 @@
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const header = document.querySelector('.l-header');
 
+  /* ---------- 헤더 다운로드 버튼: 안드로이드에서는 Google Play로 ---------- */
+  const cta = document.querySelector('.cta-mini[data-play]');
+  if (cta && /Android/i.test(navigator.userAgent)) cta.href = cta.dataset.play;
+
   /* ---------- 헤더 배경 ---------- */
   const onHeader = () => header && header.classList.toggle('is-scrolled', window.scrollY > 12);
 
