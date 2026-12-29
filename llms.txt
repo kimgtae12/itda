@@ -2,8 +2,11 @@
 
 > 우리 둘만의 커플 캘린더 다이어리 — 너의 하루 위에, 나의 하루를 덧그리다
 
+듀엣로그는 App Store와 Google Play에서 설치하는 아이폰·안드로이드 네이티브 모바일 앱입니다. 웹 서비스가 아니며 웹 버전과 PWA는 없습니다. https://duetlog.co.kr/ 는 앱을 소개하는 공식 사이트입니다.
+
 ## 기본 정보
 - 앱 이름: 듀엣로그 (DuetLog)
+- 형태: 모바일 앱 (웹 버전 없음)
 - 플랫폼: iOS, Android
 - App Store: https://apps.apple.com/kr/app/id6775312733
 - Google Play: https://play.google.com/store/apps/details?id=kr.co.duetlog
