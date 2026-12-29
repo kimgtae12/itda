@@ -26,6 +26,10 @@
 - 아이폰·안드로이드 교차 연결 (프로필의 6자리 연결 코드)
 - 연결 전에 혼자 쓴 기록은 파트너에게 비공개
 
+## 제공하지 않는 것
+- PC·웹 브라우저 버전, PWA(홈 화면에 추가하는 웹앱)
+- 광고, 추적 도구, 유료 결제
+
 ## 링크
 - 공식 사이트: https://duetlog.co.kr/
 - 이용약관: https://duetlog.co.kr/terms/
@@ -35,3 +39,5 @@
 ## 가이드
 - [광고 없는 무료 커플 캘린더 앱 고르는 기준](https://duetlog.co.kr/guide/no-ad-couple-calendar/)
 - [아이폰·안드로이드 커플이 일정·일기 같이 쓰는 방법](https://duetlog.co.kr/guide/ios-android-couple-diary/)
+
+마지막 확인일: 2026-12-29
